@@ -1,6 +1,6 @@
 {
   "name": "pi-lens-lean",
-  "version": "4.5.3",
+  "version": "4.5.4",
   "private": true,
   "type": "module",
   "description": "Lean wrapper for pi-lens: two fixed tools instead of thirteen, same runtime, the four skills declared statically.",
@@ -22,7 +22,7 @@
     "check": "npm run typecheck && npm test"
   },
   "dependencies": {
-    "pi-lens": "4.5.2"
+    "pi-lens": "4.5.3"
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": ">=1.0.0",

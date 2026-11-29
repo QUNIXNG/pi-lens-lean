@@ -1,7 +1,7 @@
 # pi-lens-lean
 
 <!-- token-benchmark:summary:start -->
-> **Token 基准：Lean 394，上游 `pi-lens@4.5.2` 2,733 — 少 85.6%。**
+> **Token 基准：Lean 394，上游 `pi-lens@4.5.3` 2,733 — 少 85.6%。**
 <!-- token-benchmark:summary:end -->
 
 [English](README.en.md)
@@ -16,8 +16,8 @@
 
 | 变体 | 工具与提示词贡献 | 合计 |
 |---|---|---:|
-| Lean `pi-lens-lean@4.5.2` | `lens_code` (160) + `lens` (234) | **394** |
-| 上游 `pi-lens@4.5.2` | `lens_diagnostics` (643) + `symbol_search` (384) + `effective_config` (209) + `project_report` (257) + `module_report` (565) + `read_symbol` (233) + `read_enclosing` (322) + `pi_lens_activate_tools` (120) | **2,733** |
+| Lean `pi-lens-lean@4.5.4` | `lens_code` (160) + `lens` (234) | **394** |
+| 上游 `pi-lens@4.5.3` | `lens_diagnostics` (643) + `symbol_search` (384) + `effective_config` (209) + `project_report` (257) + `module_report` (565) + `read_symbol` (233) + `read_enclosing` (322) + `pi_lens_activate_tools` (120) | **2,733** |
 
 省 **2,339 token（85.6%）**。
 
@@ -35,7 +35,7 @@
 pi install git:github.com/QUNIXNG/pi-lens-lean
 ```
 
-未发布到 npm。需要钉某个版本就在后面加 tag：`git:github.com/QUNIXNG/pi-lens-lean@v4.5.2`。
+未发布到 npm。需要钉某个版本就在后面加 tag：`git:github.com/QUNIXNG/pi-lens-lean@v4.5.4`。
 
 装之前先移除 `npm:pi-lens`；两个一起装会把 pi-lens 注册两次。npm 可能警告 `@ast-grep/cli` 的安装脚本未获批准，ast-grep 仍能正常工作，忽略即可。
 
@@ -91,7 +91,7 @@ npm run check
 
 ## 版本
 
-上游运行时钉在 npm 上的 `pi-lens@4.5.2`。
+上游运行时钉在 npm 上的 `pi-lens@4.5.3`。
 
 本仓库 fork 自 [kunkun9527/pi-lens-lean](https://github.com/kunkun9527/pi-lens-lean)，在它基础上重新钉版本、更新仓库元数据（owner 改名）。`main` 分支放这层外壳，`upstream` 分支镜像上游 `pi-lens` 源码作参考。
 

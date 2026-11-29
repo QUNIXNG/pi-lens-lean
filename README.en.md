@@ -1,7 +1,7 @@
 # pi-lens-lean
 
 <!-- token-benchmark:summary:start -->
-> **Token benchmark: Lean 394, upstream `pi-lens@4.5.2` 2,733 — 85.6% fewer.**
+> **Token benchmark: Lean 394, upstream `pi-lens@4.5.3` 2,733 — 85.6% fewer.**
 <!-- token-benchmark:summary:end -->
 
 A lean shell around [`pi-lens`](https://github.com/apmantza/pi-lens). The upstream runtime runs unchanged — post-write checks, LSP, formatting, read-guard, findings delivery — and only the context the model sees on **every request** is cut down.
@@ -14,8 +14,8 @@ This wrapper collapses 13 tools into 2 facades and keeps the operation names, ro
 
 | Variant | Tool and prompt contribution | Total |
 | --- | --- | ---: |
-| Lean `pi-lens-lean@4.5.2` | `lens_code` (160) + `lens` (234) | **394** |
-| Upstream `pi-lens@4.5.2` | `lens_diagnostics` (643) + `symbol_search` (384) + `effective_config` (209) + `project_report` (257) + `module_report` (565) + `read_symbol` (233) + `read_enclosing` (322) + `pi_lens_activate_tools` (120) | **2,733** |
+| Lean `pi-lens-lean@4.5.4` | `lens_code` (160) + `lens` (234) | **394** |
+| Upstream `pi-lens@4.5.3` | `lens_diagnostics` (643) + `symbol_search` (384) + `effective_config` (209) + `project_report` (257) + `module_report` (565) + `read_symbol` (233) + `read_enclosing` (322) + `pi_lens_activate_tools` (120) | **2,733** |
 
 Saves **2,339 tokens (85.6%)**.
 
@@ -33,7 +33,7 @@ Saves **2,339 tokens (85.6%)**.
 pi install git:github.com/QUNIXNG/pi-lens-lean
 ```
 
-Not published to npm. To pin a release, append a tag: `git:github.com/QUNIXNG/pi-lens-lean@v4.5.2`. Remove `npm:pi-lens` first; loading both registers pi-lens twice. npm may warn that the `@ast-grep/cli` install script is not approved — ast-grep still works, ignore it.
+Not published to npm. To pin a release, append a tag: `git:github.com/QUNIXNG/pi-lens-lean@v4.5.4`. Remove `npm:pi-lens` first; loading both registers pi-lens twice. npm may warn that the `@ast-grep/cli` install script is not approved — ast-grep still works, ignore it.
 
 ## Usage
 
@@ -68,7 +68,7 @@ npm run check
 
 ## Version
 
-The upstream runtime is pinned to `pi-lens@4.5.2` from npm. This is a fork of [kunkun9527/pi-lens-lean](https://github.com/kunkun9527/pi-lens-lean), re-pinned and with repository metadata updated after the owner rename; the `upstream` branch mirrors upstream `pi-lens` as a source reference.
+The upstream runtime is pinned to `pi-lens@4.5.3` from npm. This is a fork of [kunkun9527/pi-lens-lean](https://github.com/kunkun9527/pi-lens-lean), re-pinned and with repository metadata updated after the owner rename; the `upstream` branch mirrors upstream `pi-lens` as a source reference.
 
 ## License
 

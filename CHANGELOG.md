@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.5.4] - 2026-11-29
+
+Re-pinned the upstream runtime from `pi-lens@4.5.2` to **`pi-lens@4.5.3`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
+
+Upstream 4.5.3 is a context-injection and process-hygiene release: findings pi-lens injects are now repeated unchanged by default on `anthropic-messages` models so the provider's prompt cache keeps hitting (`contextInjection.retain: false` opts out), the retention caps became config keys (`contextInjection.retainMaxEntries` / `retainMaxBytes` / `retainMaxSessions`, `0` removes a cap), a held commit names what clears it, markdown and Lua edits beside an auxiliary are confirmed clean instead of re-checked, a hung runner left by a killed host is reaped, a timed-out analyze ends everything it started, and the Opengrep rule pack streams to disk. None of this changes the registered tool surface.
+
+- `npm run check` passes: TypeScript is clean and `tests/facade.test.mjs` passes 8/8, including routing against the real `pi-lens@4.5.3` schemas.
+- The tool surface is unchanged between 4.5.2 and 4.5.3: dumping the registered `registerTool` definitions from both versions yields the same 13 tools with identical character counts (4,772 tokens by the `ceil(characters / 4)` proxy). The model-facing contribution documented in the README (Lean 394, upstream 2,733) therefore carries over unchanged.
+- The package version is now 4.5.4, not 4.5.3, to keep it clear of the upstream version it pins.
+
 ## [4.5.3] - 2026-11-29
 
 Documentation only. No change to the facade, the pin, or the tool surface.
