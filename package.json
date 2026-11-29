@@ -1,6 +1,6 @@
 {
   "name": "pi-lens-lean",
-  "version": "4.5.2",
+  "version": "4.5.3",
   "private": true,
   "type": "module",
   "description": "Lean wrapper for pi-lens: two fixed tools instead of thirteen, same runtime, the four skills declared statically.",

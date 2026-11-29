@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.5.3] - 2026-11-29
+
+Documentation only. No change to the facade, the pin, or the tool surface.
+
+- `README.md` is now the Chinese main document and `README.en.md` the English edition, matching the layout used across this account. The old English `README.md` and duplicate Chinese `README.zh-CN.md` are merged into that pair, and `README.zh-CN.md` is removed.
+- The token benchmark blocks keep their markers verbatim, so the regenerating tooling still finds them.
+- `npm run check` passes: TypeScript clean, `tests/facade.test.mjs` 8/8.
+
 ## [4.5.2] - 2026-11-22
 
 Re-pinned the upstream runtime from `pi-lens@4.5.1` to **`pi-lens@4.5.2`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
