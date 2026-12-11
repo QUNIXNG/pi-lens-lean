@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.6.1] - 2026-12-11
+
+Re-pinned the upstream runtime from `pi-lens@4.5.3` to **`pi-lens@4.6.0`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
+
+Upstream 4.6.0 adds a warnings-as-errors switch (`--lens-warnings-as-errors` / `warningsAsErrors.enabled`) that lets an edited-line warning block a turn like an error, a per-language `languages` setting choosing the language server, linters, formatter and autofix tools (`lsp` / `lint` / `format` / `autofix`), shebang-based language detection for extensionless scripts such as `bin/deploy`, retained injections on by default for locally served models (a `llama.cpp` provider, loopback, private-network or link-local base URL), and a batch of LSP fixes (newly created module clearing TS2307, F# workspace init, symlinked file sharing one warm-up and crash count, orphaned server recovery, waits that end when their answer stops mattering) plus layered `ignore` lines applying from their own folder. None of this changes the registered tool surface.
+
+- `npm run check` passes: TypeScript is clean and `tests/facade.test.mjs` passes 8/8, including routing against the real `pi-lens@4.6.0` schemas.
+- The tool surface is unchanged between 4.5.3 and 4.6.0: dumping the registered `registerTool` definitions from both versions yields the same 13 tools with the same names, required fields and property sets. Only `lsp_navigation`'s description shrank by 60 characters (2,512 → 2,452 characters; 628 → 613 tokens), so the whole surface moves from 18,872 to 18,812 characters (4,718 → 4,703 by the `ceil(characters / 4)` proxy). The eight tools in the README benchmark are byte-identical, so the 394 / 2,733 / 85.6% figures stand as written.
+- The package version is now 4.6.1, not 4.6.0, to keep it clear of the upstream version it pins.
+
 ## [4.5.4] - 2026-11-29
 
 Re-pinned the upstream runtime from `pi-lens@4.5.2` to **`pi-lens@4.5.3`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
