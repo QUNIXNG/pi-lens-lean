@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.6.2] - 2026-12-13
+
+Re-pinned the upstream runtime from `pi-lens@4.6.0` to **`pi-lens@4.6.1`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
+
+Upstream 4.6.1 is a language-server and host integration release: the diagnostics widget collapses when you click its header (`ui.compactWidget` still gives the one-line summary), context-injection retention now defaults on for `claude-bridge` after a session re-import would otherwise rewrite the whole prompt cache, the `/lens-map` command and `PI_LENS_MAP_MAX_NODES` are gone (`project_report` and `lens_diagnostics` still cover the project view), and a long batch of LSP fixes: “confirmed clean” now requires an answer for the current content, servers an MCP client never ends a turn for are released on idle, pull-capable servers answer edits at once instead of on a timer, C# solutions, Vue files, nested Ruby/F#/Lean/Python projects and Windows 8.3 short-name roots resolve correctly, and commit-gate, turn-end and mark-store records no longer outlive their cause. None of this changes the registered tool surface.
+
+- `npm run check` passes: TypeScript is clean and `tests/facade.test.mjs` passes 8/8, including routing against the real `pi-lens@4.6.1` schemas.
+- The tool surface is byte-identical between 4.6.0 and 4.6.1: loading both versions and serialising each registered `registerTool` definition as `{name, description, parameters}` yields 13/13 identical tool names and 0 changed characters, so the README benchmark (Lean 394, upstream 2,733, 85.6%) stands unchanged.
+- The package version is now 4.6.2, not 4.6.1, to keep it clear of the upstream version it pins.
+
 ## [4.6.1] - 2026-12-11
 
 Re-pinned the upstream runtime from `pi-lens@4.5.3` to **`pi-lens@4.6.0`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
