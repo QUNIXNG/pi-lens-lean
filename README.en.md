@@ -4,7 +4,9 @@
 > **Token benchmark: Lean 394, upstream `pi-lens@4.6.1` 2,733 — 85.6% fewer.**
 <!-- token-benchmark:summary:end -->
 
-A lean shell around [`pi-lens`](https://github.com/apmantza/pi-lens). The upstream runtime runs unchanged — post-write checks, LSP, formatting, read-guard, findings delivery — and only the context the model sees on **every request** is cut down.
+**Startup:** Restore the snapshot word index on first read. The first search may take longer. A refresh or reset supersedes the pending index. The postinstall script patches only the local, checksum-verified pi-lens@4.6.1 entry. Shared dependencies, mismatches or disabled install scripts leave upstream behavior in place.
+
+A lean shell around [`pi-lens`](https://github.com/apmantza/pi-lens). The wrapper retains upstream features — post-write checks, LSP, formatting, read-guard, findings delivery — and only the context the model sees on **every request** is cut down.
 
 ## The problem
 

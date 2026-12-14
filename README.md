@@ -4,9 +4,11 @@
 > **Token 基准：Lean 394，上游 `pi-lens@4.6.1` 2,733 — 少 85.6%。**
 <!-- token-benchmark:summary:end -->
 
+**启动优化：**首次读取时才恢复快照中的词索引，因此首次搜索可能稍慢。后台刷新或清空索引会直接替换待恢复的数据。 安装脚本仅修改扩展目录内校验通过的 pi-lens@4.6.1 入口。共享依赖、校验不符或禁用安装脚本时，保留上游行为。
+
 [English](README.en.md)
 
-对 [`pi-lens`](https://github.com/apmantza/pi-lens) 的一层精简外壳。上游运行时原样跑（写后检查、LSP、格式化、read-guard、findings 投递都不变），只砍掉模型**每轮请求都要看**的那部分上下文。
+对 [`pi-lens`](https://github.com/apmantza/pi-lens) 的一层精简外壳。保留上游功能（写后检查、LSP、格式化、read-guard、findings 投递都不变），只砍掉模型**每轮请求都要看**的那部分上下文。
 
 ## 问题
 

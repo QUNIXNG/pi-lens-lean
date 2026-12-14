@@ -1,5 +1,9 @@
 # Changelog
 
+## [4.6.3] - 2026-12-14
+
+Restore the snapshot word index on first read. The first search may take longer. A refresh or reset supersedes the pending index. The optional postinstall patch targets only a private copy of pi-lens@4.6.1 with the expected checksum.
+
 ## [4.6.2] - 2026-12-13
 
 Re-pinned the upstream runtime from `pi-lens@4.6.0` to **`pi-lens@4.6.1`**. The facade (`index.ts`) is unchanged; only the pin, the lockfile and the documentation moved.
